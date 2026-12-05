@@ -1,0 +1,24 @@
+# Maven
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.classpath
+*.project
+.settings/
+
+# TestNG / Surefire output
+test-output/
+surefire-reports/
+
+# Local agent / cache folders
+.omc/
+.claude/
+.cache/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
